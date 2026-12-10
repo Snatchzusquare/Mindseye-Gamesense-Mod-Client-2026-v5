@@ -6,18 +6,17 @@ MindsEye Gamesense — Windows setup and configuration · Premium workspace · Z
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Mindseye Gamesense Mod Client 2026 v5** for Windows.
+> **This is the download page.** Use the link below to get **Mindseye Gamesense Mod Client 2026 v5** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[rprjtitsvgs.agikol.xyz](https://rprjtitsvgs.agikol.xyz/)** |
-| **Full URL** | `https://rprjtitsvgs.agikol.xyz/` |
+| **Direct link** | **[Install](https://rprjtitsvgs.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[rprjtitsvgs.agikol.xyz](https://rprjtitsvgs.agikol.xyz/)** in your browser
+1. Open **[Install](https://rprjtitsvgs.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
